@@ -1,0 +1,75 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* LOGIN */
+div .log{
+    background:rgb(23, 32, 41);
+    font-size:0.7em;
+    font-family:Sans-Serif;
+    width:65%;
+}
+.imgg{
+    height:30px;
+    width:30px;
+}
+.inp{
+    padding:11px;
+    width:90%;
+    color:white;
+}
+.button{
+    width: 90%;
+}
+div a{
+    text-decoration:none;
+}
+.meta{
+    height:20px;
+    width:20px;
+}
+
+/* PASSWORD */
+div .pass{
+    background:rgb(23, 32, 41);
+    font-size:0.7em;
+    font-family:Sans-Serif;
+    width:62%;
+}
+.inp2{
+    padding:11px;
+    width:90%;
+    color:white;
+}
+.divv{
+    background:rgb(8, 16, 24);
+    margin-top:-30px;
+}
+.pswrd{
+    margin-bottom:170px;
+}
+.fbb{
+    height:15px;
+    width:15px;
+}
+.hr{
+    margin:-15px 0 -10px;
+}
+
+/* CREATE */
+div .mob{
+    background:rgb(23, 32, 41);
+    font-size:0.7em;
+    font-family:Sans-Serif;
+    width:62%;
+}
+
+/* EMAIL */
+div .email{
+    background:rgb(23, 32, 41);
+    font-size:0.7em;
+    font-family:Sans-Serif;
+    width:68%;
+}
